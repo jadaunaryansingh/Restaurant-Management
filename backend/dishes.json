@@ -1,0 +1,52 @@
+[
+  {
+    "dishId": "1",
+    "dishName": "Jeera Rice",
+    "imageUrl": "https://nosh-assignment.s3.ap-south-1.amazonaws.com/jeera-rice.jpg",
+    "isPublished": true,
+    "price": 120.00,
+    "rating": 4.5,
+    "prepTime": "15 mins",
+    "category": "Sides"
+  },
+  {
+    "dishId": "2",
+    "dishName": "Paneer Tikka",
+    "imageUrl": "https://nosh-assignment.s3.ap-south-1.amazonaws.com/paneer-tikka.jpg",
+    "isPublished": true,
+    "price": 240.00,
+    "rating": 4.7,
+    "prepTime": "20 mins",
+    "category": "Appetizers"
+  },
+  {
+    "dishId": "3",
+    "dishName": "Rabdi",
+    "imageUrl": "https://nosh-assignment.s3.ap-south-1.amazonaws.com/rabdi.jpg",
+    "isPublished": true,
+    "price": 90.00,
+    "rating": 4.9,
+    "prepTime": "10 mins",
+    "category": "Desserts"
+  },
+  {
+    "dishId": "4",
+    "dishName": "Chicken Biryani",
+    "imageUrl": "https://nosh-assignment.s3.ap-south-1.amazonaws.com/chicken-biryani.jpg",
+    "isPublished": true,
+    "price": 280.00,
+    "rating": 4.8,
+    "prepTime": "30 mins",
+    "category": "Main Course"
+  },
+  {
+    "dishId": "5",
+    "dishName": "Alfredo Pasta",
+    "imageUrl": "https://nosh-assignment.s3.ap-south-1.amazonaws.com/alfredo-pasta.jpg",
+    "isPublished": true,
+    "price": 190.00,
+    "rating": 4.6,
+    "prepTime": "20 mins",
+    "category": "Main Course"
+  }
+]
