@@ -7,7 +7,7 @@ import {
 } from 'lucide-react';
 import './App.css';
 
-const BACKEND_URL = 'http://localhost:5000';
+const BACKEND_URL = import.meta.env.VITE_BACKEND_URL || 'http://localhost:5000';
 
 function App() {
   // Parse URL path to divide User and Admin portals
